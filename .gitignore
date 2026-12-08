@@ -7,7 +7,6 @@ archive/
 sentiment_model.joblib
 archive/
 archive/
-*.joblib
 sentiment_model.joblib
 archive/
 
